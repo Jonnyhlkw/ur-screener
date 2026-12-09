@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+config.json
+creds*.json
+!creds.example.json
+*.db
+status.json
+results.json
+logs/
+*-backup-*.json

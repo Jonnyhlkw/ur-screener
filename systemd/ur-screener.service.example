@@ -1,0 +1,17 @@
+[Unit]
+Description=ur-screener resident peer screening service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=urscreener
+WorkingDirectory=/opt/ur-screener
+Environment=UR_SCREENER_CONFIG=/opt/ur-screener/config.json
+Environment=UR_SCREENER_HOME=/opt/ur-screener
+ExecStart=/usr/bin/python3 -m ur_screener daemon
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

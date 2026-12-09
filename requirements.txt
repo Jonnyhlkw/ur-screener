@@ -1,0 +1,4 @@
+# Optional: needed for the JS-heavy reputation checkers
+# (Scamalytics, IP2Location, IPPure human-traffic ratio).
+# The core screening loop runs on the standard library + curl + sing-box.
+scrapling>=0.3
