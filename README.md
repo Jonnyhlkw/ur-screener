@@ -1,5 +1,7 @@
 # ur-screener
 
+> 原作者：[@Jonnyhlkw](https://x.com/Jonnyhlkw)（X）
+
 A resident screening service that continuously evaluates the quality of
 [URnetwork](https://ur.network) (BringYour) residential proxy peers and
 keeps the best qualified exit bound to your account.
